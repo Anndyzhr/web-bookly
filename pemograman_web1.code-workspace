@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../pemograman_web1"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "pemograman_web1"
+	}
+}

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOOKLY - Login Anggota</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+        .login-card {
+            position: relative;
+            z-index: 999;
+            pointer-events: auto;
+            width: 100%;
+            max-width: 380px;
+            padding: 32px 28px;
+            border-radius: 18px;
+            border: 1.5px solid #e6b8c4;
+            background-color: rgba(255, 240, 245, 0.5);
+            box-shadow: 0 8px 24px rgba(155, 82, 101, 0.12);
+            text-align: center;
+        }
+        .login-card h1 {
+            margin: 8px 0 6px;
+            color: #9b5265;
+        }
+        .login-card p {
+            margin-bottom: 20px;
+            font-size: 0.95em;
+        }
+        .form-group {
+            text-align: left;
+            margin-bottom: 14px;
+        }
+        .form-group label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+            font-size: 0.9em;
+        }
+        .form-group input {
+            width: 100%;
+            padding: 10px 12px;
+            border-radius: 10px;
+            border: 1px solid #d8a7b4;
+            box-sizing: border-box;
+            font-size: 0.95em;
+            pointer-events: auto;
+        }
+        .login-btn {
+            width: 100%;
+            padding: 11px;
+            margin-top: 8px;
+            border: none;
+            border-radius: 10px;
+            background-color: #9b5265;
+            color: white;
+            font-weight: bold;
+            font-size: 1em;
+            cursor: pointer;
+            pointer-events: auto;
+        }
+        .login-btn:hover {
+            opacity: 0.9;
+        }
+        .login-hint {
+            margin-top: 14px;
+            font-size: 0.85em;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="login-card">
+        <p class="small-title">MEMBER ACCESS ✿</p>
+        <h1>BOOKLY ♡</h1>
+        <p>Silakan login menggunakan akun anggota untuk mengakses koleksi novel & peminjaman.</p>
+
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="loginUsername">Username</label>
+                <input type="text" id="loginUsername" placeholder="Masukkan username..." required>
+            </div>
+
+            <div class="form-group">
+                <label for="loginPassword">Password</label>
+                <input type="password" id="loginPassword" placeholder="Masukkan password..." required>
+            </div>
+
+            <button type="submit" class="login-btn">Masuk →</button>
+        </form>
+
+        <p id="loginError" style="color: #c0392b; font-weight: bold; margin-top: 12px; font-size: 0.9em;"></p>
+        <p class="login-hint">Akun Anggota: <b>buku</b> / <b>bookly12345</b></p>
+    </div>
+
+    <script>
+        if (localStorage.getItem("darkMode") === "enabled") {
+            document.body.classList.add("dark-mode");
+        }
+
+        if (localStorage.getItem("booklyLoggedIn") === "true" && localStorage.getItem("booklyUser") === "buku") {
+            window.location.href = "index.html";
+        } else {
+            localStorage.removeItem("booklyLoggedIn");
+            localStorage.removeItem("booklyUser");
+        }
+
+        document.getElementById("loginForm").addEventListener("submit", function(e) {
+            e.preventDefault();
+            const user = document.getElementById("loginUsername").value.trim();
+            const pass = document.getElementById("loginPassword").value.trim();
+            const errorText = document.getElementById("loginError");
+
+            if (user === "buku" && pass === "bookly12345") {
+                localStorage.setItem("booklyLoggedIn", "true");
+                localStorage.setItem("booklyUser", user);
+                window.location.href = "index.html";
+            } else {
+                errorText.textContent = "❌ Username atau password salah!";
+            }
+        });
+    </script>
+
+</body>
+</html>

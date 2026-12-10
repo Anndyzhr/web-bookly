@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOOKLY - Rekomendasi Novel</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">BOOKLY ♡</div>
+
+        <div class="nav-menu">
+            <a href="index.html">Home</a>
+            <a href="books.html">Books</a>
+            <a href="recommendation.html">Recommendation</a>
+            <a href="favorite.html">Favorite ♡</a>
+            <button id="darkModeToggle" class="dark-btn" title="Ganti Tema">🌙</button>
+        </div>
+    </nav>
+
+
+    <section class="hero">
+        <div class="hero-text">
+
+            <p class="small-title">WELCOME TO BOOKLY ✿</p>
+
+            <h1>
+                Find Your Next<br>
+                Favorite Novel
+            </h1>
+
+            <p>
+                Temukan novel yang sesuai dengan
+                selera dan mood membaca kamu.
+            </p>
+
+            <button onclick="window.location.href='books.html'">Explore Books →</button>
+
+        </div>
+
+        <div class="hero-decoration">
+            📖
+        </div>
+    </section>
+
+
+    <hr>
+
+
+    <h2>Buku Populer ♡</h2>
+
+    <div class="book-container">
+
+        <!-- Novel 1 -->
+        <div class="book-card" onclick="openDetail('cantik-itu-luka')">
+            <div class="book-cover">
+                <img src="images/cantik-itu-luka.jpeg" alt="Cantik Itu Luka">
+            </div>
+            <h3>Cantik Itu Luka</h3>
+            <p>Eka Kurniawan</p>
+            <p>⭐ 4.9 | Fiction</p>
+            <p style="font-weight: bold; color: #9b5265;">🔞 Usia: 18+ Tahun</p>
+        </div>
+
+        <!-- Novel 2 -->
+        <div class="book-card" onclick="openDetail('i-want-to-die')">
+            <div class="book-cover">
+                <img src="images/i-want-to-die.jpeg" alt="I Want To Die But I Want To Eat Tteokpokki">
+            </div>
+            <h3>I Want To Die But I Want To Eat Tteokpokki</h3>
+            <p>Baek Se Hee</p>
+            <p>⭐ 4.8 | Self Improvement</p>
+            <p style="font-weight: bold; color: #9b5265;">Usia: 15+ Tahun</p>
+        </div>
+
+        <!-- Novel 3 -->
+        <div class="book-card" onclick="openDetail('laut-bercerita')">
+            <div class="book-cover">
+                <img src="images/laut-bercerita.jpeg" alt="Laut Bercerita">
+            </div>
+            <h3>Laut Bercerita</h3>
+            <p>Leila S.</p>
+            <p>⭐ 4.9 | Fiction</p>
+            <p style="font-weight: bold; color: #9b5265;">Usia: 17+ Tahun</p>
+        </div>
+
+        <!-- Novel 4 -->
+        <div class="book-card" onclick="openDetail('bumi')">
+            <div class="book-cover">
+                <img src="images/bumi.jpg" alt="Bumi">
+            </div>
+            <h3>Bumi</h3>
+            <p>Tere Liye</p>
+            <p>⭐ 4.8 | Fantasy</p>
+            <p style="font-weight: bold; color: #9b5265;">Usia: 12+ Tahun</p>
+        </div>
+
+        <!-- Novel 5 -->
+        <div class="book-card" onclick="openDetail('hujan')">
+            <div class="book-cover">
+                <img src="images/hujan.jpg" alt="Hujan">
+            </div>
+            <h3>Hujan</h3>
+            <p>Tere Liye</p>
+            <p>⭐ 4.9 | Fiction</p>
+            <p style="font-weight: bold; color: #9b5265;">Usia: 13+ Tahun</p>
+        </div>
+
+        <!-- Novel 6 -->
+        <div class="book-card" onclick="openDetail('laskar-pelangi')">
+            <div class="book-cover">
+                <img src="images/laskar-pelangi.jpg" alt="Laskar Pelangi">
+            </div>
+            <h3>Laskar Pelangi</h3>
+            <p>Andrea Hirata</p>
+            <p>⭐ 4.9 | Fiction</p>
+            <p style="font-weight: bold; color: #9b5265;">Usia: 10+ Tahun</p>
+        </div>
+
+        <!-- Novel 7 -->
+        <div class="book-card" onclick="openDetail('atomic-habits')">
+            <div class="book-cover">
+                <img src="images/atomic-habits.jpeg" alt="Atomic Habits">
+            </div>
+            <h3>Atomic Habits</h3>
+            <p>James Clear</p>
+            <p>⭐ 4.9 | Self Improvement</p>
+            <p style="font-weight: bold; color: #9b5265;">Usia: 15+ Tahun</p>
+        </div>
+
+        <!-- Novel 8 -->
+        <div class="book-card" onclick="openDetail('dilan-1990')">
+            <div class="book-cover">
+                <img src="images/dilan-1990.jpeg" alt="Dilan 1990">
+            </div>
+            <h3>Dilan 1990</h3>
+            <p>Pidi Baiq</p>
+            <p>⭐ 4.7 | Romance</p>
+            <p style="font-weight: bold; color: #9b5265;">Usia: 15+ Tahun</p>
+        </div>
+
+        <!-- Novel 9 -->
+        <div class="book-card" onclick="openDetail('pulang')">
+            <div class="book-cover">
+                <img src="https://covers.openlibrary.org/b/isbn/9786020822129-L.jpg" alt="Pulang">
+            </div>
+            <h3>Pulang</h3>
+            <p>Tere Liye</p>
+            <p>⭐ 4.8 | Fiction</p>
+            <p style="font-weight: bold; color: #9b5265;">Usia: 15+ Tahun</p>
+        </div>
+
+        <!-- Novel 10 -->
+        <div class="book-card" onclick="openDetail('filosofi-teras')">
+            <div class="book-cover">
+                <img src="https://covers.openlibrary.org/b/olid/OL32069702M-L.jpg" alt="Filosofi Teras">
+            </div>
+            <h3>Filosofi Teras</h3>
+            <p>Henry Manampiring</p>
+            <p>⭐ 4.9 | Self Improvement</p>
+            <p style="font-weight: bold; color: #9b5265;">Usia: 15+ Tahun</p>
+        </div>
+
+        <!-- Novel 11 -->
+        <div class="book-card" onclick="openDetail('harry-potter')">
+            <div class="book-cover">
+                <img src="https://covers.openlibrary.org/b/isbn/9780590353427-L.jpg" alt="Harry Potter and the Sorcerer's Stone">
+            </div>
+            <h3>Harry Potter and the Sorcerer's Stone</h3>
+            <p>J.K. Rowling</p>
+            <p>⭐ 4.9 | Fantasy</p>
+            <p style="font-weight: bold; color: #9b5265;">Usia: 10+ Tahun</p>
+        </div>
+
+        <!-- Novel 12 -->
+        <div class="book-card" onclick="openDetail('sherlock-holmes')">
+            <div class="book-cover">
+                <img src="https://covers.openlibrary.org/b/isbn/9780140439083-L.jpg" alt="A Study in Scarlet">
+            </div>
+            <h3>A Study in Scarlet</h3>
+            <p>Arthur Conan Doyle</p>
+            <p>⭐ 4.8 | Mystery</p>
+            <p style="font-weight: bold; color: #9b5265;">Usia: 13+ Tahun</p>
+        </div>
+
+        <!-- Novel 13 -->
+        <div class="book-card" onclick="openDetail('and-then-there-were-none')">
+            <div class="book-cover">
+                <img src="https://covers.openlibrary.org/b/isbn/9780062073488-L.jpg" alt="And Then There Were None">
+            </div>
+            <h3>And Then There Were None</h3>
+            <p>Agatha Christie</p>
+            <p>⭐ 4.9 | Mystery</p>
+            <p style="font-weight: bold; color: #9b5265;">Usia: 15+ Tahun</p>
+        </div>
+
+        <!-- Novel 14 -->
+        <div class="book-card" onclick="openDetail('the-midnight-library')">
+            <div class="book-cover">
+                <img src="https://covers.openlibrary.org/b/isbn/9780525559474-L.jpg" alt="The Midnight Library">
+            </div>
+            <h3>The Midnight Library</h3>
+            <p>Matt Haig</p>
+            <p>⭐ 4.7 | Fantasy</p>
+            <p style="font-weight: bold; color: #9b5265;">Usia: 15+ Tahun</p>
+        </div>
+
+    </div>
+
+
+    <hr>
+
+
+    <h2>Explore by Genre</h2>
+
+    <div class="genre-filter">
+        <button data-genre="Romance">Romance</button>
+        <button data-genre="Fantasy">Fantasy</button>
+        <button data-genre="Mystery">Mystery</button>
+        <button data-genre="Fiction">Fiction</button>
+        <button data-genre="Self Improvement">Self Improvement</button>
+    </div>
+
+    <script src="js/books.js"></script>
+
+</body>
+</html>

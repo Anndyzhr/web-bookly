@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BOOKLY - Recommendation</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="logo">BOOKLY ♡</div>
+
+        <div class="nav-menu">
+            <a href="index.html">Home</a>
+            <a href="books.html">Books</a>
+            <a href="recommendation.html">Recommendation</a>
+            <a href="favorite.html">Favorite ♡</a>
+            <button id="darkModeToggle" class="dark-btn" title="Ganti Tema">🌙</button>
+        </div>
+
+    </nav>
+
+
+    <section class="page-header">
+
+        <p class="small-title">BOOK RECOMMENDATION ✿</p>
+
+        <h1>Find Your Next Read</h1>
+
+        <p>
+            Pilih genre yang kamu suka dan temukan novel yang cocok untuk dibaca.
+        </p>
+
+    </section>
+
+
+    <hr>
+
+
+    <h2>Choose Your Favorite Genre ♡</h2>
+
+    <div class="genre-filter" id="recGenreButtons">
+        <button data-genre="Romance">Romance</button>
+        <button data-genre="Fantasy">Fantasy</button>
+        <button data-genre="Mystery">Mystery</button>
+        <button data-genre="Fiction">Fiction</button>
+        <button data-genre="Self Improvement">Self Improvement</button>
+    </div>
+
+
+    <hr>
+
+
+    <h2>Recommended For You ♡</h2>
+
+    <p id="recEmptyText">Pilih genre terlebih dahulu untuk melihat rekomendasi novel.</p>
+
+    <div class="book-container" id="recommendationContainer">
+    </div>
+
+
+    <script src="js/books.js"></script>
+
+</body>
+
+</html>

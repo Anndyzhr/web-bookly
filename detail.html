@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOOKLY - Book Detail</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">BOOKLY ♡</div>
+
+        <div class="nav-menu">
+            <a href="index.html">Home</a>
+            <a href="books.html">Books</a>
+            <a href="recommendation.html">Recommendation</a>
+            <a href="favorite.html">Favorite ♡</a>
+            <button id="darkModeToggle" class="dark-btn" title="Ganti Tema">🌙</button>
+        </div>
+    </nav>
+
+
+    <section class="book-detail">
+
+        <div class="detail-cover">
+            <img id="detailCover" src="" alt="Book Cover">
+        </div>
+
+        <div class="detail-info">
+
+            <p class="small-title">BOOK DETAIL ✿</p>
+
+            <h1 id="detailTitle">Judul Novel</h1>
+
+            <h3 id="detailAuthor">Penulis</h3>
+
+            <p class="detail-rating" id="detailRating">
+                ⭐ 0.0 | Genre
+            </p>
+
+            <h3>Sinopsis</h3>
+
+            <p id="detailSynopsis">
+                Sinopsis novel akan muncul di sini.
+            </p>
+
+            <button id="favoriteButton">
+                ♡ Add to Favorite
+            </button>
+
+            <!-- FORM PEMINJAMAN BUKU & DATA PEMINJAM -->
+            <div class="borrow-box" style="margin-top: 20px; padding: 16px; border: 1.5px solid #e6b8c4; border-radius: 12px; background-color: rgba(255, 240, 245, 0.4);">
+                <h3 style="margin-top: 0;">📖 Pinjam Buku (Maks. 7 Hari)</h3>
+                
+                <p id="bookStockInfo" style="font-weight: bold; color: #9b5265; margin-bottom: 12px;">
+                    📦 Sisa Stok: 5 / 5 buku
+                </p>
+
+                <!-- DATA PEMINJAM -->
+                <div style="margin-bottom: 10px;">
+                    <label for="borrowerName" style="display: block; font-weight: bold; margin-bottom: 4px;">Nama Peminjam:</label>
+                    <input type="text" id="borrowerName" placeholder="Masukkan nama lengkap..." style="padding: 8px; border-radius: 8px; border: 1px solid #ccc; width: 100%; max-width: 280px;">
+                </div>
+
+                <div style="margin-bottom: 10px;">
+                    <label for="borrowerId" style="display: block; font-weight: bold; margin-bottom: 4px;">NIM / ID Anggota:</label>
+                    <input type="text" id="borrowerId" placeholder="Contoh: 24101140xxxx" style="padding: 8px; border-radius: 8px; border: 1px solid #ccc; width: 100%; max-width: 280px;">
+                </div>
+
+                <div style="margin-bottom: 10px;">
+                    <label for="borrowerPhone" style="display: block; font-weight: bold; margin-bottom: 4px;">No. HP / WhatsApp:</label>
+                    <input type="tel" id="borrowerPhone" placeholder="Contoh: 0812xxxxxxxx" style="padding: 8px; border-radius: 8px; border: 1px solid #ccc; width: 100%; max-width: 280px;">
+                </div>
+
+                <!-- TANGGAL PINJAM & KEMBALI -->
+                <div style="margin-bottom: 10px;">
+                    <label for="borrowDate" style="display: block; font-weight: bold; margin-bottom: 4px;">Tanggal Peminjaman:</label>
+                    <input type="date" id="borrowDate" style="padding: 8px; border-radius: 8px; border: 1px solid #ccc; width: 100%; max-width: 280px;">
+                </div>
+
+                <div style="margin-bottom: 12px;">
+                    <label for="returnDate" style="display: block; font-weight: bold; margin-bottom: 4px;">Batas Tanggal Pengembalian:</label>
+                    <input type="date" id="returnDate" readonly style="padding: 8px; border-radius: 8px; border: 1px solid #ccc; width: 100%; max-width: 280px; background-color: #f3f3f3; color: #555;">
+                    <small style="display: block; color: #9b5265; margin-top: 4px;">*Otomatis 7 hari dari tanggal peminjaman</small>
+                </div>
+
+                <button id="borrowButton" type="button">
+                    📚 Pinjam Novel Ini
+                </button>
+                <p id="borrowStatus" style="margin-top: 10px; font-weight: bold; color: #9b5265;"></p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- BAGIAN ULASAN & RATING PEMBACA -->
+    <section class="review-section" style="max-width: 900px; margin: 30px auto; padding: 20px; border-top: 1.5px solid #e6b8c4;">
+        <h2>Ulasan & Rating Pembaca 💬</h2>
+
+        <div class="review-form" style="padding: 16px; border: 1.5px solid #e6b8c4; border-radius: 12px; background-color: rgba(255, 240, 245, 0.35); margin-bottom: 20px;">
+            <h3 style="margin-top: 0;">Tulis Ulasan Kamu ✿</h3>
+
+            <div style="margin-bottom: 10px;">
+                <label for="reviewRating" style="display: block; font-weight: bold; margin-bottom: 4px;">Pilih Rating:</label>
+                <select id="reviewRating" style="padding: 8px; border-radius: 8px; border: 1px solid #ccc; width: 100%; max-width: 240px;">
+                    <option value="5">⭐⭐⭐⭐⭐ (5/5 - Bagus Banget!)</option>
+                    <option value="4">⭐⭐⭐⭐ (4/5 - Seru & Direkomendasikan)</option>
+                    <option value="3">⭐⭐⭐ (3/5 - Cukup Oke)</option>
+                    <option value="2">⭐⭐ (2/5 - Kurang Cocok)</option>
+                    <option value="1">⭐ (1/5 - Tidak Suka)</option>
+                </select>
+            </div>
+
+            <div style="margin-bottom: 12px;">
+                <label for="reviewComment" style="display: block; font-weight: bold; margin-bottom: 4px;">Komentar / Kesan Membaca:</label>
+                <textarea id="reviewComment" rows="3" placeholder="Bagikan pendapatmu tentang alur cerita atau karakter novel ini..." style="padding: 10px; border-radius: 8px; border: 1px solid #ccc; width: 100%; box-sizing: border-box; font-family: inherit;"></textarea>
+            </div>
+
+            <button id="submitReviewBtn" type="button">
+                ✍️ Kirim Ulasan
+            </button>
+        </div>
+
+        <div id="reviewList"></div>
+        <p id="emptyReviewText" style="color: #777; font-style: italic;">Belum ada ulasan untuk novel ini. Jadilah yang pertama mengulas!</p>
+    </section>
+
+
+    <script src="js/books.js"></script>
+
+</body>
+
+</html>
